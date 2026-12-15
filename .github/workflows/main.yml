@@ -29,10 +29,11 @@ jobs:
           gradle-version: '8.8'
 
       - name: Build with Gradle
+        working-directory: ./umbral-rpg-mod
         run: gradle build
 
       - name: Upload built mod JAR
         uses: actions/upload-artifact@v4
         with:
           name: umbral-rpg-mod-jar
-          path: build/libs/*.jar
+          path: umbral-rpg-mod/build/libs/*.jar
