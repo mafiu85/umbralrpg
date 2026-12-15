@@ -16,6 +16,7 @@ jobs:
       - name: Unzip mod project
         run: |
           unzip -o umbral-rpg-mod.zip
+          sed -i 's/BossBar.Progress.NOTCHED_10/BossBar.Style.NOTCHED_10/g' umbral-rpg-mod/src/main/java/com/fabio/umbralrpg/entity/MatiuBossEntity.java
 
       - name: Set up JDK 21
         uses: actions/setup-java@v4
